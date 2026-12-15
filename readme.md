@@ -41,3 +41,6 @@ This exsits to for the Minecraft Slideshow mod
     - ['EXITNAME2' Sign (included in images in /Sign/highway)](https://en.wikipedia.org/wiki/File:MUTCD_E1-2.svg)
     - ['EXITONLY' Sign (included in images in /Sign/highway)](https://en.wikipedia.org/wiki/File:MUTCD_E11-1d.svg)
     - ['' Sign (included in inmages /sign/road/)](https://en.wikipedia.org/wiki/File:MUTCD_W4-3L.svg)
+ 
+  - Kitty-cat.jpg file
+  - Photo by <a href="https://unsplash.com/@kabofoods?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Kabo</a> on <a href="https://unsplash.com/photos/orange-and-white-tabby-cat-BHJs5TZ-Nt0?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
